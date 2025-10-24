@@ -70,7 +70,12 @@ li{
     margin-top: 1.5rem;
 }
 /* header styling */
-
+header{
+    position: sticky;
+    top: 0;
+    left: 0;
+    background: var(--hint-yellow);
+}
 .navbar{
     min-height: 14vh;
 }
